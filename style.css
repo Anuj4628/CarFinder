@@ -1,0 +1,141 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:black;
+}
+
+
+.search-box{
+width:100%;
+padding:30px;
+text-align:center;
+}
+
+.search-box h1{
+color:white;
+margin-bottom:20px;
+}
+
+.search-bar{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.search-bar input{
+width:350px;
+padding:12px;
+border-radius:8px;
+border:none;
+font-size:16px;
+}
+
+.search-bar button{
+padding:12px 20px;
+border:none;
+background:#ff3c3c;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.search-bar button:hover{
+background:#d60000;
+}
+
+
+main{
+padding:30px;
+}
+
+.car-card{
+width:100%;
+background:white;
+border-radius:12px;
+padding:30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+margin-bottom:20px;
+}
+
+.car-card img{
+width:400px;
+height:220px;
+border-radius:10px;
+}
+
+.div h2{
+font-size:40px;
+}
+
+.div h2 span{
+font-size:20px;
+font-weight:500;
+}
+
+.div h4{
+margin-top:8px;
+}
+
+
+
+.color{
+display:flex;
+align-items:center;
+margin-top:10px;
+gap:5px;
+}
+
+.color div{
+width:22px;
+height:22px;
+border-radius:50%;
+border:1px solid black;
+}
+
+
+
+.div3{
+width:200px;
+}
+
+.pros{
+color:green;
+margin-top:10px;
+}
+
+.cons{
+color:red;
+margin-top:10px;
+}
+
+.pros-p p::before{
+content:"- ";
+}
+
+.cons-c p::before{
+content:"- ";
+}
+
+
+.div1{
+position:relative;
+}
+
+.div1 h5{
+position:absolute;
+top:10px;
+right:10px;
+background:green;
+color:white;
+padding:5px 10px;
+border-radius:5px;
+}
